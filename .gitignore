@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+.playwright/
+
+# Development guide and test files
+SENTRY_DEVELOPMENT_GUIDE.md
+test-*.js
+test-*.md
+
+# Demo site (has its own separate repo)
+apps/demo-site/
