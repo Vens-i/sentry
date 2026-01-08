@@ -2,6 +2,7 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import checkRouter from './routes/check';
+import streamRouter from './routes/stream';
 // import dotenv from 'dotenv';
 
 
@@ -12,6 +13,7 @@ app.use(cors());
 app.use(express.json({ limit: '10mb' }));
 
 app.use('/api/check', checkRouter);
+app.use('/api/stream', streamRouter);
 
 app.get('/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });

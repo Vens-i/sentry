@@ -10,7 +10,10 @@ coverage/
 # Development guide and test files
 SENTRY_DEVELOPMENT_GUIDE.md
 test-*.js
+test-*.ts
 test-*.md
 
 # Demo site (has its own separate repo)
 apps/demo-site/
+TESTING_UI.md
+COMMIT_MESSAGE.md
